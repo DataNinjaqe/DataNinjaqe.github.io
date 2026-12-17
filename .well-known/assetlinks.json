@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.seeker.match3",
+    "sha256_cert_fingerprints": ["7C:C8:E7:E9:85:68:1C:C6:29:20:99:F2:8E:40:BB:3C:DE:ED:39:90:47:3F:C8:51:D9:73:C6:99:20:26:90:24"]
+  }
+}]
